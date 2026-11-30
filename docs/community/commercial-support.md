@@ -8,7 +8,9 @@ Apache KIE is a widely used technology. As such, companies have built products a
 
 ### Aletyx
 
-[Aletyx](https://aletyx.ai) offers the [Aletyx Enterprise Build of Drools](https://aletyx.ai/build-of-drools/) and the [Aletyx Enterprise Build of Kogito](https://aletyx.ai/build-of-kogito/), both based on Apache KIE technologies and extended with features for enterprise environments with a flat [pricing model](https://aletyx.ai/pricing/). Aletyx consulting [services](https://aletyx.ai/consulting-services/) are available to support modernization efforts, migration from legacy or discontinued versions, and the adoption of hybrid enterprise AI architectures that integrate rules, processes, GenAI and AI agents for decision and workflow automation. Aletyx also provides [training](https://aletyx.ai/training-programs/) on Drools, Kogito, and DMN for developers, architects, and business analysts.
+[Aletyx Platform](https://aletyx.ai/platform/) provides commercial support for Drools and Kogito. Every subscription tier includes the [Aletyx Enterprise Build of Drools](https://aletyx.ai/enterprise-drools/) for business rules and the [Aletyx Enterprise Build of Kogito](https://aletyx.ai/enterprise-kogito/) for decisions and workflows, with production support, bug fixes, and security updates. Teams can also make their rules and workflows available to AI agents through the Model Context Protocol (MCP).
+
+For teams running existing Drools or jBPM applications, selected tiers include Drools 7 compatibility and the [Aletyx Enterprise Build of KIE Server](https://aletyx.ai/enterprise-kie-server/). Aletyx uses a [transparent subscription pricing model](https://aletyx.ai/pricing/), with published starting prices and a breakdown of production capacity and support coverage for each tier. Aletyx also offers [migration consulting](https://aletyx.ai/consulting/) and [training in Drools, jBPM, and Kogito](https://aletyx.ai/training/).
 
 
 ### IBM
