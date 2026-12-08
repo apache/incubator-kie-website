@@ -136,7 +136,7 @@ New in 10.3: the **DRL VS Code extension** is built from `packages/drl-vscode-ex
 
 ### 4. Build the Dev Deployment blank app (optional)
 
-The Dev Deployment Quarkus blank app (and its container image) is **not provided as a convenience binary** in 10.3.0. It is built on Quarkus, which brings in Hibernate ORM (LGPL). If you use KIE Sandbox Dev Deployments, build it yourself from the sources.
+The Dev Deployment Quarkus blank app (and its container image) is **not provided as a convenience binary** in 10.3.0. It is built on Quarkus, which transitively brings in `lit-element-state` (LGPL-3.0-or-later) through the Quarkus Dev UI (`quarkus-vertx-http-dev-ui-resources`). If you use KIE Sandbox Dev Deployments, build it yourself from the sources.
 
 **Environment requirements:** same as 3.2, with Docker (~8 GB of memory).
 
