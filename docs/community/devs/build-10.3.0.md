@@ -163,5 +163,3 @@ The app takes about 2 minutes to start. Once `http://localhost:8080/q/health` re
 :::tip
 On macOS / Apple Silicon, if you get `no match for platform in manifest`, use a buildx builder that supports `linux/amd64` (`docker buildx use desktop-linux`) and rebuild the base image. If you get `docker-credential-desktop: executable file not found`, run `export PATH="$HOME/.docker/bin:$PATH"`.
 :::
-
-To run the app without a container, see the [`dev-deployment-quarkus-blank-app` README](https://github.com/apache/incubator-kie-tools/tree/main/packages/dev-deployment-quarkus-blank-app#building-your-own-blank-app).
