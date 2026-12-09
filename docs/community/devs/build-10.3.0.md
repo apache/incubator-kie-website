@@ -133,3 +133,33 @@ pnpm bootstrap && KIE_TOOLS_BUILD__runTests=false KIE_TOOLS_BUILD__buildExamples
 
 
 New in 10.3: the **DRL VS Code extension** is built from `packages/drl-vscode-extension`. Its `.vsix` ends up in `packages/drl-vscode-extension/dist`.
+
+### 4. Build the Dev Deployment blank app (optional)
+
+The Dev Deployment Quarkus blank app (and its container image) is **not provided as a convenience binary** in 10.3.0. It is built on Quarkus, which transitively brings in `lit-element-state` (LGPL-3.0-or-later) through the Quarkus Dev UI (`io.quarkus:quarkus-devui-resources`, used by `quarkus:dev`). If you use KIE Sandbox Dev Deployments, build it yourself from the sources.
+
+**Environment requirements:** same as 3.2, with Docker (~8 GB of memory).
+
+**Build commands** (from `incubator-kie-tools`, after step 3.1):
+```bash
+export KIE_TOOLS_BUILD__buildContainerImages=true
+pnpm bootstrap -F @kie-tools/dev-deployment-quarkus-blank-app-image...
+pnpm build:prod -F @kie-tools/dev-deployment-quarkus-blank-app-image...
+```
+
+**Produced artifacts:** the image `docker.io/apache/incubator-kie-sandbox-dev-deployment-quarkus-blank-app:main` in the local container registry.
+
+**Test it:**
+```bash
+docker run -p 8080:8080 -e DEV_DEPLOYMENT__UPLOAD_SERVICE_API_KEY=dev \
+  docker.io/apache/incubator-kie-sandbox-dev-deployment-quarkus-blank-app:main
+
+# in another terminal, upload a zip with your models (DMN, BPMN, etc)
+curl -X POST -F "myFile=@model.zip" 'http://localhost:8080/upload?apiKey=dev'
+```
+
+The app takes about 2 minutes to start. Once `http://localhost:8080/q/health` returns `200`, a DMN model named `Hello` is served at `POST http://localhost:8080/Hello`.
+
+:::tip
+On macOS / Apple Silicon, if you get `no match for platform in manifest`, use a buildx builder that supports `linux/amd64` (`docker buildx use desktop-linux`) and rebuild the base image. If you get `docker-credential-desktop: executable file not found`, run `export PATH="$HOME/.docker/bin:$PATH"`.
+:::
