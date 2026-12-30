@@ -85,7 +85,7 @@ Change is never easy, especially when it involves tools that teams have relied o
 
 - **10.0.0 (December 2024)**: New DMN Editor released. Classic editors marked as deprecated with warnings added
 - **10.1.0 (July 2025)**: New Test Scenario Editor released
-- **10.2.0 (April 2026)**: New BPMN Editor released. Classic editors removed
+- **10.2.0 (April 2027)**: New BPMN Editor released. Classic editors removed
 
 This phased approach gave the community time to:
 - Test the new editors in non-production environments

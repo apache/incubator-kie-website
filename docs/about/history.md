@@ -36,7 +36,7 @@ sidebar_position: 2
 - **July 2025** — **10.1.0**, the second release, adding SonataFlow and Tools to
   the components released together
   ([announcement](/blog/kie_10_1_0_release)).
-- **April 2026** — **10.2.0**, the third release, completing the move to the
+- **April 2027** — **10.2.0**, the third release, completing the move to the
   next-generation editors and to Apache-compliant dependencies
   ([announcement](/blog/kie_10_2_0_release)).
 
